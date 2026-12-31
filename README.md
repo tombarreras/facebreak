@@ -43,7 +43,7 @@ Walkthroughs and feature demos are on the [**Red Baron Software YouTube channel*
 - **Platform:** Android (Kotlin / Java)
 - **ML runtime:** TensorFlow Lite — 14 `.tflite` models executed on-device
 - **Services:** Firebase, Google Play Billing (premium IAP)
-- **Privacy by design:** no image ever leaves the device; no server-side inference
+- **Privacy by design:** no image ever leaves the device; no server-side inference ([privacy policy](https://tombarreras.github.io/facebreak/privacy/))
 
 ## About the author
 
